@@ -1,2 +1,2 @@
 # Organizador gráfico
-![Captura desde 2025-06-10 04-02-13](https://github.com/user-attachments/assets/0b62a399-6e29-4458-a4ff-8026fa682405)
+![WhatsApp Image 2025-06-10 at 9 17 01 AM](https://github.com/user-attachments/assets/38cb5dee-a485-44b3-bc4a-fca38df00b90)
